@@ -1,4 +1,5 @@
 **Kaj so Letalske karte.si**
+
 Letalske karte.si je spletna stran, ki omogoča kupcem kupovanje letalskih kart kar preko spletne strani oz. interneta. Nakup letalske karte je enostaven, varen ter bolj napreden način. Vi samo morate vedeti kam in kdaj želite potovati.
 
 **Destinacije ter ponudbe**
